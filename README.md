@@ -3,7 +3,19 @@
 **Adaptive Quantum Error Defense and Resource-Aware Strategy Game**
 
 QuantumGrad Qiskit Fall Fest 2026 · Beyond · Team Quantum Guardian
+## Team Members
 
+**Team Name:** Quantum Guardian
+
+| S.No | Name |
+|------|------|
+| 1 | Shylan Kamesh S |
+| 2 | Derin Godson |
+| 3 | Dharun Karthick K |
+
+**Institution:** Amrita Vishwa Vidyapeetham, Nagercoil
+
+**Track:** Beyond (Advanced)
 Start with the [executed scientific demo](notebooks/demo.ipynb) or run the Streamlit game below. The notebook contains the experiment code and can run independently of the app.
 
 ![Quantum Guardian Mission Control showing the Bell circuit and measured repetition-code results](assets/mission-control.png)
