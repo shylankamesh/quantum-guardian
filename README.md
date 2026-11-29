@@ -9,7 +9,7 @@ QuantumGrad Qiskit Fall Fest 2026 · Beyond · Team Quantum Guardian
 
 | S.No | Name |
 |------|------|
-| 1 | Shylan Kamesh S |
+| 1 | Shylan Kamesh S (Leader) |
 | 2 | Derin Godson |
 | 3 | Dharun Karthick K |
 
